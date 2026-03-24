@@ -1,0 +1,19 @@
+{
+  "name": "fast-grep",
+  "version": "1.0.0",
+  "description": "Trigram-based inverted index for fast code search",
+  "main": "dist/cli.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/cli.ts",
+    "demo": "ts-node src/demo.ts"
+  },
+  "dependencies": {
+    "fast-glob": "^3.3.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.11.0"
+  }
+}
